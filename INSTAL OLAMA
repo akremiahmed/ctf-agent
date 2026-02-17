@@ -1,0 +1,3 @@
+pip install ollama
+ollama pull jimscard/blackhat-hacker:v2
+cd ~/ctf-agent && python3 ctf_agent.py
